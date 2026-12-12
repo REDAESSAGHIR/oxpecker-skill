@@ -33,7 +33,7 @@ For other AI tools, paste `oxpecker/SKILL.md` (and `marketing.md` for marketing 
 Copy `oxpecker-ticks-template.md`, add it to your project, and save the updates the AI gives you. Do not publish your filled list.
 
 ## Status
-Early version. Not yet tested on any AI model. Feedback and test results are welcome in Issues.
+Early version. Feedback and test results are welcome in Issues.
 
 It does not replace financial or legal advice.
 
