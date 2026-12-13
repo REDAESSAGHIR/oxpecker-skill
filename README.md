@@ -1,3 +1,4 @@
+<img src="oxpecker-logo.png" width="160" alt="Oxpecker logo">
 # Oxpecker
 
 An AI skill that remembers what you never checked, and warns you before you build on it.
