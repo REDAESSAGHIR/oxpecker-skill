@@ -1,4 +1,5 @@
 <img src="oxpecker-logo.png" width="160" alt="Oxpecker logo">
+
 # Oxpecker
 
 An AI skill that remembers what you never checked, and warns you before you build on it.
@@ -18,12 +19,14 @@ After the plan, Oxpecker is designed to add something like:
 This is an illustration, not a recorded test result.
 
 ## What it does
+
 - At most one "tick" per task, and silence when there is nothing to flag
 - Warns you when new work depends on an unchecked tick
 - `deep audit` and `devil's advocate` on request
 - Extra checks for marketing decisions
 
 ## Install on Claude
+
 1. Download this repository and zip the `oxpecker` folder.
 2. In Claude, turn on code execution in Settings.
 3. Go to Customize > Skills and upload the zip.
@@ -31,12 +34,15 @@ This is an illustration, not a recorded test result.
 For other AI tools, paste `oxpecker/SKILL.md` (and `marketing.md` for marketing work) into their instructions.
 
 ## Keep your tick list
+
 Copy `oxpecker-ticks-template.md`, add it to your project, and save the updates the AI gives you. Do not publish your filled list.
 
 ## Status
+
 Early version. Feedback and test results are welcome in Issues.
 
 It does not replace financial or legal advice.
 
 ## License
+
 MIT
